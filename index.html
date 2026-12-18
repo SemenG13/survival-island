@@ -15,7 +15,7 @@
 <div class="vignette"></div>
 <header class="topbar">
   <div class="brand"><span class="brand-mark">SI</span><div><b>SURVIVAL ISLAND</b><small>ОДИНОКИЙ ОСТРОВ</small></div></div>
-  <div class="top-actions"><span id="save-status">● АВТОСОХРАНЕНИЕ</span><button id="pause-btn" class="icon-btn" aria-label="Пауза">Ⅱ</button></div>
+  <div class="top-actions"><span id="save-status">● АВТОСОХРАНЕНИЕ</span><button id="sound-btn" class="icon-btn" aria-label="Звук и настройки">♫</button><button id="pause-btn" class="icon-btn" aria-label="Пауза">Ⅱ</button></div>
 </header>
 <aside class="status-panel glass">
   <div class="panel-title">СОСТОЯНИЕ</div>
@@ -23,11 +23,11 @@
   <div class="stat"><span>⌁ Голод</span><b id="hunger-value">100</b><div class="bar"><i id="hunger-bar" class="hunger"></i></div></div>
   <div class="stat"><span>◉ Жажда</span><b id="thirst-value">100</b><div class="bar"><i id="thirst-bar" class="thirst"></i></div></div>
   <div class="stat"><span>♨ Энергия</span><b id="energy-value">100</b><div class="bar"><i id="energy-bar" class="energy"></i></div></div>
-  <div class="dayline"><span id="day-label">ДЕНЬ 1</span><span id="time-label">08:00</span></div>
+  <div class="dayline"><span id="day-label">ДЕНЬ 1</span><span id="time-label">08:00</span></div><div class="dayline"><span>🌡️ Температура</span><b id="temp-value">24°C</b></div>
 </aside>
 <section class="objective glass"><small>ТЕКУЩАЯ ЦЕЛЬ</small><b id="objective">Собери 5 веток и 3 камня</b><span id="objective-progress">0 / 8 ресурсов</span></section>
 <div class="crosshair">+</div>
-<div id="hint" class="hint glass">WASD — движение · мышь — обзор · E — подобрать</div>
+<div id="hint" class="hint glass">WASD — движение · мышь — обзор · E — действие · F — атака · T — факел</div>
 <div class="bottom-ui">
   <div class="quickbar glass" id="quickbar">
     <button class="slot selected" data-slot="0"><span>🪓</span><small>1</small></button>
@@ -40,7 +40,7 @@
 </div>
 <div id="mobile-controls" aria-label="Мобильное управление">
   <div class="joystick" id="joystick"><div class="stick" id="stick"></div></div>
-  <div class="mobile-actions"><button id="mobile-interact">E</button><button id="mobile-jump">↑</button></div>
+  <div class="mobile-actions"><button id="mobile-interact">E</button><button id="mobile-jump">↑</button><button id="mobile-attack">⚔</button><button id="mobile-torch">🔦</button></div>
   <div class="look-zone" id="look-zone"></div>
 </div>
 <div id="panel-overlay" class="overlay hidden">
