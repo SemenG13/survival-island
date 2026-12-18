@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#14251e">
+<meta name="description" content="Survival Island — 3D survival game">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Survival Island</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"></div>
+<div class="vignette"></div>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">SI</span><div><b>SURVIVAL ISLAND</b><small>ОДИНОКИЙ ОСТРОВ</small></div></div>
+  <div class="top-actions"><span id="save-status">● АВТОСОХРАНЕНИЕ</span><button id="pause-btn" class="icon-btn" aria-label="Пауза">Ⅱ</button></div>
+</header>
+<aside class="status-panel glass">
+  <div class="panel-title">СОСТОЯНИЕ</div>
+  <div class="stat"><span>❤ Здоровье</span><b id="health-value">100</b><div class="bar"><i id="health-bar" class="health"></i></div></div>
+  <div class="stat"><span>⌁ Голод</span><b id="hunger-value">100</b><div class="bar"><i id="hunger-bar" class="hunger"></i></div></div>
+  <div class="stat"><span>◉ Жажда</span><b id="thirst-value">100</b><div class="bar"><i id="thirst-bar" class="thirst"></i></div></div>
+  <div class="stat"><span>♨ Энергия</span><b id="energy-value">100</b><div class="bar"><i id="energy-bar" class="energy"></i></div></div>
+  <div class="dayline"><span id="day-label">ДЕНЬ 1</span><span id="time-label">08:00</span></div>
+</aside>
+<section class="objective glass"><small>ТЕКУЩАЯ ЦЕЛЬ</small><b id="objective">Собери 5 веток и 3 камня</b><span id="objective-progress">0 / 8 ресурсов</span></section>
+<div class="crosshair">+</div>
+<div id="hint" class="hint glass">WASD — движение · мышь — обзор · E — подобрать</div>
+<div class="bottom-ui">
+  <div class="quickbar glass" id="quickbar">
+    <button class="slot selected" data-slot="0"><span>🪓</span><small>1</small></button>
+    <button class="slot" data-slot="1"><span>🪵</span><small>2</small><em id="wood-count">0</em></button>
+    <button class="slot" data-slot="2"><span>🪨</span><small>3</small><em id="stone-count">0</em></button>
+    <button class="slot" data-slot="3"><span>🥥</span><small>4</small><em id="food-count">0</em></button>
+    <button class="slot" data-slot="4"><span>💧</span><small>5</small><em id="water-count">0</em></button>
+  </div>
+  <div class="action-row"><button id="interact-btn" class="action primary">СОБРАТЬ <kbd>E</kbd></button><button id="craft-btn" class="action">КРАФТ <kbd>C</kbd></button><button id="inventory-btn" class="action">ИНВЕНТАРЬ <kbd>I</kbd></button></div>
+</div>
+<div id="mobile-controls" aria-label="Мобильное управление">
+  <div class="joystick" id="joystick"><div class="stick" id="stick"></div></div>
+  <div class="mobile-actions"><button id="mobile-interact">E</button><button id="mobile-jump">↑</button></div>
+  <div class="look-zone" id="look-zone"></div>
+</div>
+<div id="panel-overlay" class="overlay hidden">
+  <section class="modal glass">
+    <button id="close-panel" class="close">×</button>
+    <div id="panel-content"></div>
+  </section>
+</div>
+<div id="toast" class="toast"></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

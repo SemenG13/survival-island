@@ -1,0 +1,18 @@
+{
+  "name": "Survival Island",
+  "short_name": "Survival",
+  "description": "3D survival game on a deserted island",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#14251e",
+  "theme_color": "#14251e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
